@@ -8,11 +8,15 @@
 * Óscar Davila Sampedro
 
 ## Reparto de trabajo
+### Todos los miembros del grupo
+* Leer documentación del proyecto.
+* Documentarse acerca de SOLID.
+* Puesta a punto del repositorio (etiquetas para issues
 
 ## Estado de tareas
-Inicio de proyecto.
-Creación de rama develop.
-Modificación del fichero README.md
+1. Inicio de proyecto.
+1. Creación de rama develop.
+1. Modificación del fichero README.md
 
 
 ## Decisiones Tomadas
