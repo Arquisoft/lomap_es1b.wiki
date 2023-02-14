@@ -1,3 +1,4 @@
 # Actas
 * [31/01/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-01-(31-01-2023))
 * [07/02/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-02-(07-02-2023))
+* [14/02/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-03)
