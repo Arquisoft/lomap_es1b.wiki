@@ -14,4 +14,4 @@
 * Asignación del resto de documentación a cada miembro
 ## Trabajo para la próxima sesión 
 * Rellenar los primeros puntos de la documentación
-    * Terminar todos los issues relacionados a la documentación(https://github.com/Arquisoft/lomap_es1b/issues)
+    * [Terminar todos los issues relacionados a la documentación](https://github.com/Arquisoft/lomap_es1b/issues)
