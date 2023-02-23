@@ -3,6 +3,7 @@
 * [07/02/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-02-(07-02-2023))
 * [14/02/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-03-(14-02-2023))
 * [21/02/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-04-(21-02-2023))
+* [23/02/2023](https://github.com/Arquisoft/lomap_es1b/wiki/Acta-05-(23-02-2023))
 
 # ADRs (Architecture decision records)
 * [ADR #1: Front end JavaScript library](https://github.com/Arquisoft/lomap_es1b/wiki/ADR-%231:-Front-end-JavaScript-library)
